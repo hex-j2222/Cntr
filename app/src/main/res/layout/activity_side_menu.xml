@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#99000000">
+
+    <!-- لوحة القائمة من اليمين -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:background="#000000"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <!-- الرأس: أيقونات البحث والحساب + اسم التطبيق -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="32dp">
+
+            <!-- أيقوني الحساب والبحث -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:orientation="horizontal"
+                android:background="@drawable/circle_button_bg"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_person"
+                    android:contentDescription="حساب" />
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_search"
+                    android:contentDescription="بحث"
+                    android:layout_marginStart="16dp" />
+
+            </LinearLayout>
+
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+
+            <!-- اسم التطبيق (بالون) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="اسم التطبيق سيكون هنا"
+                android:textColor="#000000"
+                android:background="@drawable/app_name_bubble"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+        <!-- ===== عناصر القائمة ===== -->
+
+        <!-- المكتبة -->
+        <LinearLayout
+            android:id="@+id/menu_library"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|end"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="المكتبة"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:gravity="end"
+                android:layout_marginEnd="16dp" />
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_library"
+                android:contentDescription="المكتبة" />
+
+        </LinearLayout>
+
+        <!-- المشروعات -->
+        <LinearLayout
+            android:id="@+id/menu_projects"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|end"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="المشروعات"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:gravity="end"
+                android:layout_marginEnd="16dp" />
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_projects"
+                android:contentDescription="المشروعات" />
+
+        </LinearLayout>
+
+        <!-- التطبيقات -->
+        <LinearLayout
+            android:id="@+id/menu_apps"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|end"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="التطبيقات"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:gravity="end"
+                android:layout_marginEnd="16dp" />
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_apps"
+                android:contentDescription="التطبيقات" />
+
+        </LinearLayout>
+
+        <!-- المزيد -->
+        <LinearLayout
+            android:id="@+id/menu_more"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|end"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="المزيد"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:gravity="end"
+                android:layout_marginEnd="16dp" />
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_more"
+                android:contentDescription="المزيد" />
+
+        </LinearLayout>
+
+        <!-- قسم الدردشات الأخيرة -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الدردشات الأخيرة"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:gravity="end"
+            android:layout_marginBottom="12dp" />
+
+        <!-- بطاقات الدردشات (placeholder) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <View
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/chat_card_bg"
+                android:layout_marginStart="12dp" />
+
+            <View
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/chat_card_bg_dark" />
+
+        </LinearLayout>
+
+        <!-- فضاء متبقي -->
+        <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+        <!-- زر الدردشة الجديدة (أزرق) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@drawable/new_chat_button_bg"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginBottom="32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="الدردشة"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:layout_marginEnd="8dp" />
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_edit"
+                android:contentDescription="دردشة جديدة" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

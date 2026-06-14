@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="permission_required">يجب منح الصلاحيات</string>
+    <string name="service_running">الخدمة تعمل</string>
+</resources>

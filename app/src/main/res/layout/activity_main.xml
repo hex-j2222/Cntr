@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- ===== الشريط العلوي ===== -->
+
+    <!-- زر الكاميرا (يسار - دائري) -->
+    <ImageButton
+        android:id="@+id/btn_camera_scan"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/circle_button_bg"
+        android:src="@drawable/ic_scan"
+        android:padding="12dp"
+        android:contentDescription="مسح"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- زر Plus اشترك (وسط) -->
+    <LinearLayout
+        android:id="@+id/btn_subscribe"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:background="@drawable/subscribe_button_bg"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btn_menu"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦"
+            android:textColor="#6666FF"
+            android:textSize="14sp"
+            android:layout_marginEnd="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="اشترك في Plus"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+    <!-- زر القائمة (يمين - دائري) -->
+    <ImageButton
+        android:id="@+id/btn_menu"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/circle_button_bg"
+        android:src="@drawable/ic_menu"
+        android:padding="14dp"
+        android:contentDescription="القائمة"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- ===== القائمة العائمة السفلية (خيارات) ===== -->
+
+    <!-- خيار: أنشئ صورة -->
+    <LinearLayout
+        android:id="@+id/option_create_image"
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="@drawable/option_item_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/option_write"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="أنشئ صورة"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginEnd="12dp" />
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_image"
+            android:contentDescription="صورة" />
+
+    </LinearLayout>
+
+    <!-- خيار: الكتابة أو التحرير -->
+    <LinearLayout
+        android:id="@+id/option_write"
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="@drawable/option_item_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/option_search"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="الكتابة أو التحرير"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginEnd="12dp" />
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_edit"
+            android:contentDescription="كتابة" />
+
+    </LinearLayout>
+
+    <!-- خيار: ابحث عن شيء ما -->
+    <LinearLayout
+        android:id="@+id/option_search"
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="@drawable/option_item_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_bar"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ابحث عن شيء ما"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginEnd="12dp" />
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_globe"
+            android:contentDescription="بحث" />
+
+    </LinearLayout>
+
+    <!-- ===== شريط الإدخال السفلي ===== -->
+    <LinearLayout
+        android:id="@+id/bottom_bar"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bottom_bar_bg"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="20dp">
+
+        <!-- زر الصوت (أزرق) -->
+        <ImageButton
+            android:id="@+id/btn_voice_active"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/voice_button_bg"
+            android:src="@drawable/ic_waveform"
+            android:padding="10dp"
+            android:contentDescription="صوت" />
+
+        <!-- حقل النص -->
+        <TextView
+            android:id="@+id/input_hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="اطرح سؤالك"
+            android:textColor="#888888"
+            android:textSize="16sp"
+            android:gravity="end"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp" />
+
+        <!-- زر إيقاف مربع -->
+        <View
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="#888888" />
+
+        <!-- زر الإضافة -->
+        <ImageButton
+            android:id="@+id/btn_add"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_plus"
+            android:padding="8dp"
+            android:contentDescription="إضافة"
+            android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
